@@ -1,0 +1,2 @@
+#01
+C:\Users\testi>python -c"from pymongo import MongoClient"

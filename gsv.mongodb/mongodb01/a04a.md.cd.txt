@@ -1,0 +1,5 @@
+#01
+C:\Users\testi>md "nosql/mongodb"
+
+#02
+C:\Users\testi>cd "nosql/mongodb"

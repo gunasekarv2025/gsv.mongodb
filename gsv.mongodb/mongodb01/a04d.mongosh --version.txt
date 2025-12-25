@@ -1,0 +1,3 @@
+#01
+D:\guna backup\cmr2spr\nosql\mongodb>mongosh --version
+2.5.10

@@ -1,0 +1,8 @@
+#01
+D:\guna backup\cmr2spr\nosql\mongodb>mongosh --nodb
+Current Mongosh Log ID: 694a2d2d223ff2994d1e2620
+Using Mongosh:          2.5.10
+
+For mongosh info see: https://www.mongodb.com/docs/mongodb-shell/
+
+> exit()
